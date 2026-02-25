@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body, html {
+  height: 100%;
+}
+
+/* NAVBAR */
+.header {
+  position: absolute;
+  width: 100%;
+  z-index: 10;
+  padding: 25px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fff;
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  font-weight: 300;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.menu a:hover {
+  color: #00e0ff;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url("/img/room.jpg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.65);
+  top: 0;
+  left: 0;
+}
+
+/* CONTENT */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  max-width: 800px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 14px;
+  font-weight: 300;
+  color: #ddd;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* BOTÕES */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.btn {
+  padding: 12px 35px;
+  border: 2px solid #00e0ff;
+  border-radius: 30px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: 0.4s ease;
+}
+
+.btn:hover {
+  background: #00e0ff;
+  color: #000;
+  box-shadow: 0 0 20px #00e0ff;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .menu {
+    display: none;
+  }
+}
